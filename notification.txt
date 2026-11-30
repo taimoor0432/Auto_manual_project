@@ -1,7 +1,7 @@
-libraries = v6.4
+libraries = v6.5
 notification = v6.7
 
-text = SpideyHax 4.7.0 | Premium-64Bit
+text = SpideyHax 4.7.0 - Premium 64Bit
 global = true
 korea = true
 taiwan = true
